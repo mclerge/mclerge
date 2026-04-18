@@ -4,11 +4,11 @@
 I like building stuff.<br>
 Always curious, always want to learn.
 
-Currently interning at Société Générale as a Trader Intern on the Delta One desk.
 </p>
 
  Education :
 - **B.S.** – Classe Préparatoire, *Aux Lazaristes*  
-- **M.Eng.** – *Mines Paris – PSL* (Currently in gap year)
+- **MSc in Engineering** – *Mines Paris – PSL*
+- **MSc 203 - Financial Markets** – *Dauphine – PSL*
 
-There is my cool portfolio btw: [mclerge.vercel.app](https://mclerge.vercel.app/)
+[mclerge.vercel.app](https://mclerge.vercel.app/)
