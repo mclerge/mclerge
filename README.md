@@ -11,4 +11,4 @@ Always curious, always want to learn.
 - **MSc in Engineering** – *Mines Paris – PSL*
 - **MSc 203 - Financial Markets** – *Dauphine – PSL*
 
-[mclerge.vercel.app](https://mclerge.vercel.app/)
+[maximeclerge.com](https://maximeclerge.com/)
