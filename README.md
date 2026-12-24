@@ -4,6 +4,6 @@ I'm interested in quantitative finance and quantitative research across crypto, 
 
 ![Raven Trading | Award for Exceptional Research | BTC Short-Horizon Alpha Challenge | December 2026](./raven-btc-2026-12-github.png)
 
-**Optiver market making game** (Paris, November 2026): top 1 and top 3 finishes
+**Optiver market making games** (Paris, November 2026): 1st and 3rd place in two games, 250 participants
 
 [maximeclerge.com](https://maximeclerge.com/)
