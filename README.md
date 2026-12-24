@@ -1,14 +1,7 @@
-<h1 align="left" style="font-family: 'Poppins', sans-serif;">Hi, I'm <span style="color:#4A90E2;">mclerge</span></h1>
+# Hi, I'm mclerge
 
-<p align="left" style="font-family: 'Poppins', sans-serif; font-size:16px;">
-I like building stuff.<br>
-Always curious, always want to learn.
+I'm interested in crypto market microstructure and quantitative research.
 
-</p>
-
- Education :
-- **B.S.** – Classe Préparatoire, *Aux Lazaristes*  
-- **MSc in Engineering** – *Mines Paris – PSL*
-- **MSc 203 - Financial Markets** – *Dauphine – PSL*
+![Raven Trading | Award for Exceptional Research | BTC Short-Horizon Alpha Challenge | December 2026](./raven-btc-2026-12-github.png)
 
 [maximeclerge.com](https://maximeclerge.com/)
